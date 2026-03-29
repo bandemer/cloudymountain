@@ -1,0 +1,35 @@
+<!DOCTYPE HTML>
+<html lang="de">
+<head>
+<title>Cloudy Mountain</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="robots" content="index,follow">
+<link rel="stylesheet" href="assets/css/main.css?version=18">
+</head>
+<body>
+	<video autoplay muted loop id="bgVideo">
+		<source src="assets/pexels-roman-odintsov-7593100.mp4" type="video/mp4">
+	</video>
+	<div id="content">
+		<h1>Cloudy Mountain</h1>
+		<p>Digitale Projekte gleichen dem Aufstieg auf einen wolkenverhangenen Berg. Am Anfang ist der Gipfel und das Ziel noch nicht deutlich erkennbar und manchmal erfährt man erst am Ende des Weges, ob sich die Kraft und Mühe wirklich gelohnt haben.</p>
+	</div>
+	<button id="videocontrol">Pause</button>
+	<footer>
+		<span><a href="impressum.html">Impressum</a></span>
+		<span>Video von <a href="https://www.pexels.com/de-de/video/foggy-mountain-area-7593100">ROMAN ODINTSOV</a></span>
+	</footer>
+<script>
+document.getElementById('videocontrol').addEventListener('click', function() {
+	if (this.innerHTML === 'Pause') {
+		document.getElementById('bgVideo').pause();
+		this.innerHTML = 'Play';
+	} else {
+		document.getElementById('bgVideo').play();
+		this.innerHTML = 'Pause';
+	}
+})
+</script>
+</body>
+</html>
